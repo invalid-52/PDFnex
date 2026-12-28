@@ -1,0 +1,26 @@
+node_modules/
+dist/
+public/pdfjs/
+.vercel/
+.env*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+*.log
+.DS_Store
+
+# Local reference material and QA
+/reference/
+/studio-assets/
+*Prompt*.txt
+*.zip
+check.html
+/qa/
+/test-results/
+/playwright-report/
+/personal/
+/documents/
+/*.pdf
